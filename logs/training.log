@@ -1,0 +1,69 @@
+[2026-04-18 09:50:32] [INFO] Using device: cpu
+[2026-04-18 09:50:32] [INFO] Data Leakage Check
+[2026-04-18 09:50:32] [INFO]   Filename check : PASS — no shared filenames
+[2026-04-18 09:50:46] [WARNING] [LEAKAGE] 145 files have IDENTICAL content in train and val (possible renamed duplicates)!
+[2026-04-18 09:50:46] [INFO] Classes detected : ['Aeroplanes', 'Birds', 'Drones']
+[2026-04-18 09:50:46] [INFO] Train samples    : 2006
+[2026-04-18 09:50:46] [INFO] Val   samples    : 352
+[2026-04-18 09:50:46] [INFO] Class counts     : {'Aeroplanes': 859, 'Birds': 495, 'Drones': 652}
+[2026-04-18 09:50:46] [INFO] Class weights    : {'Aeroplanes': 0.2467406839132309, 'Birds': 0.42818233370780945, 'Drones': 0.3250770568847656}
+[2026-04-18 09:50:47] [INFO] Total params     : 4,171,903
+[2026-04-18 09:50:47] [INFO] Trainable params : 164,355  (3.9% of total)
+[2026-04-18 09:50:47] [INFO] ============================================================
+[2026-04-18 09:50:47] [INFO] Starting Training  (backbone frozen — head only)
+[2026-04-18 09:50:47] [INFO] ============================================================
+[2026-04-18 09:51:47] [INFO] Epoch [001/30] | Train Loss: 0.9114 Acc: 0.6211 | Val Loss: 0.6573 Acc: 0.8324 | LR: 9.97e-04 | 60.2s
+[2026-04-18 09:52:51] [INFO] Epoch [002/30] | Train Loss: 0.8012 Acc: 0.6989 | Val Loss: 0.6120 Acc: 0.8210 | LR: 9.89e-04 | 64.0s
+[2026-04-18 09:53:57] [INFO] Epoch [003/30] | Train Loss: 0.7935 Acc: 0.7139 | Val Loss: 0.5816 Acc: 0.8665 | LR: 9.76e-04 | 66.0s
+[2026-04-18 09:55:06] [INFO] Epoch [004/30] | Train Loss: 0.7583 Acc: 0.7338 | Val Loss: 0.5632 Acc: 0.8636 | LR: 9.57e-04 | 69.1s
+[2026-04-18 09:56:16] [INFO] Epoch [005/30] | Train Loss: 0.7436 Acc: 0.7338 | Val Loss: 0.5721 Acc: 0.8835 | LR: 9.33e-04 | 69.9s
+[2026-04-18 09:57:26] [INFO] Epoch [006/30] | Train Loss: 0.7579 Acc: 0.7353 | Val Loss: 0.5609 Acc: 0.8835 | LR: 9.05e-04 | 70.5s
+[2026-04-18 09:58:35] [INFO] Epoch [007/30] | Train Loss: 0.7446 Acc: 0.7328 | Val Loss: 0.5563 Acc: 0.8778 | LR: 8.72e-04 | 68.6s
+[2026-04-18 09:59:44] [INFO] Epoch [008/30] | Train Loss: 0.7398 Acc: 0.7383 | Val Loss: 0.5638 Acc: 0.8722 | LR: 8.35e-04 | 68.5s
+[2026-04-18 09:59:44] [INFO]   Early-stop counter: 1/5
+[2026-04-18 10:00:52] [INFO] Epoch [009/30] | Train Loss: 0.7228 Acc: 0.7567 | Val Loss: 0.5597 Acc: 0.8750 | LR: 7.94e-04 | 68.7s
+[2026-04-18 10:00:52] [INFO]   Early-stop counter: 2/5
+[2026-04-18 10:02:02] [INFO] Epoch [010/30] | Train Loss: 0.7276 Acc: 0.7498 | Val Loss: 0.5472 Acc: 0.8835 | LR: 7.50e-04 | 70.1s
+[2026-04-18 10:03:12] [INFO] Epoch [011/30] | Train Loss: 0.7172 Acc: 0.7627 | Val Loss: 0.5444 Acc: 0.8920 | LR: 7.04e-04 | 69.5s
+[2026-04-18 10:04:20] [INFO] Epoch [012/30] | Train Loss: 0.7478 Acc: 0.7348 | Val Loss: 0.5361 Acc: 0.8949 | LR: 6.55e-04 | 68.5s
+[2026-04-18 10:05:29] [INFO] Epoch [013/30] | Train Loss: 0.7256 Acc: 0.7552 | Val Loss: 0.5328 Acc: 0.9006 | LR: 6.04e-04 | 68.9s
+[2026-04-18 10:06:38] [INFO] Epoch [014/30] | Train Loss: 0.7086 Acc: 0.7682 | Val Loss: 0.5445 Acc: 0.8949 | LR: 5.53e-04 | 68.6s
+[2026-04-18 10:06:38] [INFO]   Early-stop counter: 1/5
+[2026-04-18 10:07:47] [INFO] Epoch [015/30] | Train Loss: 0.7229 Acc: 0.7527 | Val Loss: 0.5236 Acc: 0.9091 | LR: 5.01e-04 | 69.2s
+[2026-04-18 10:08:55] [INFO] Epoch [016/30] | Train Loss: 0.7100 Acc: 0.7647 | Val Loss: 0.5314 Acc: 0.8807 | LR: 4.48e-04 | 68.2s
+[2026-04-18 10:08:55] [INFO]   Early-stop counter: 1/5
+[2026-04-18 10:10:04] [INFO] Epoch [017/30] | Train Loss: 0.6994 Acc: 0.7647 | Val Loss: 0.5247 Acc: 0.8892 | LR: 3.97e-04 | 68.5s
+[2026-04-18 10:10:04] [INFO]   Early-stop counter: 2/5
+[2026-04-18 10:11:13] [INFO] Epoch [018/30] | Train Loss: 0.6862 Acc: 0.7767 | Val Loss: 0.5216 Acc: 0.9119 | LR: 3.46e-04 | 69.1s
+[2026-04-18 10:12:30] [INFO] Epoch [019/30] | Train Loss: 0.6961 Acc: 0.7722 | Val Loss: 0.5233 Acc: 0.9119 | LR: 2.97e-04 | 76.7s
+[2026-04-18 10:12:30] [INFO]   Early-stop counter: 1/5
+[2026-04-18 10:13:40] [INFO] Epoch [020/30] | Train Loss: 0.6943 Acc: 0.7702 | Val Loss: 0.5173 Acc: 0.9091 | LR: 2.51e-04 | 70.0s
+[2026-04-18 10:14:47] [INFO] Epoch [021/30] | Train Loss: 0.6886 Acc: 0.7697 | Val Loss: 0.5301 Acc: 0.9062 | LR: 2.07e-04 | 66.8s
+[2026-04-18 10:14:47] [INFO]   Early-stop counter: 1/5
+[2026-04-18 10:15:53] [INFO] Epoch [022/30] | Train Loss: 0.6959 Acc: 0.7752 | Val Loss: 0.5245 Acc: 0.9034 | LR: 1.66e-04 | 66.0s
+[2026-04-18 10:15:53] [INFO]   Early-stop counter: 2/5
+[2026-04-18 10:17:17] [INFO] Epoch [023/30] | Train Loss: 0.6883 Acc: 0.7832 | Val Loss: 0.5229 Acc: 0.9034 | LR: 1.29e-04 | 84.0s
+[2026-04-18 10:17:17] [INFO]   Early-stop counter: 3/5
+[2026-04-18 10:18:23] [INFO] Epoch [024/30] | Train Loss: 0.7011 Acc: 0.7702 | Val Loss: 0.5303 Acc: 0.9006 | LR: 9.64e-05 | 66.5s
+[2026-04-18 10:18:23] [INFO]   Early-stop counter: 4/5
+[2026-04-18 10:19:30] [INFO] Epoch [025/30] | Train Loss: 0.6894 Acc: 0.7702 | Val Loss: 0.5289 Acc: 0.8977 | LR: 6.79e-05 | 67.4s
+[2026-04-18 10:19:30] [INFO]   Early-stop counter: 5/5
+[2026-04-18 10:19:30] [INFO] Early stopping triggered at epoch 25.
+[2026-04-18 10:19:30] [INFO] ============================================================
+[2026-04-18 10:19:30] [INFO] Final Evaluation on Validation Set
+[2026-04-18 10:19:30] [INFO] ============================================================
+[2026-04-18 10:19:51] [INFO] 
+              precision    recall  f1-score   support
+
+  Aeroplanes     0.9589    0.9272    0.9428       151
+       Birds     0.7905    0.9540    0.8646        87
+      Drones     0.9703    0.8596    0.9116       114
+
+    accuracy                         0.9119       352
+   macro avg     0.9066    0.9136    0.9063       352
+weighted avg     0.9210    0.9119    0.9134       352
+
+[2026-04-18 10:19:51] [INFO] Plots saved to: ./outputs/
+[2026-04-18 10:19:51] [INFO] 
+Best Val Accuracy : 0.9119
+[2026-04-18 10:19:51] [INFO] Training complete.
